@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block content %}
+    <h1>{{ template_data.title }}</h1>
+
+    {% if template_data.movies %}
+        <ul>
+            {% for movie in template_data.movies %}
+                <li>{{ movie.name }}</li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>No movies in your watch later list.</p>
+    {% endif %}
+{% endblock content %}
